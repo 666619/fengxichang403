@@ -1,0 +1,10 @@
+# 姓名：【冯玺成】 | 学号：【24001010403】 |
+# 时间：2026-12-03 | 大模型：DeepSeek-V4.1-Flash
+#
+# Netlify 路径重定向
+# 规则：命中优先级是 _redirects 从上到下，先匹配先执行。
+#   1. 根路径 / 直接 200 重写到 frontend/index.html（作品首页）
+#   2. 其余路径保持默认：找不到时走 Netlify 的 404 页面
+#      （本项目没有 SPA 客户端路由，不需要 /* -> /index.html 回退）
+
+/   /frontend/index.html   200

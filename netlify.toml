@@ -1,0 +1,13 @@
+# 姓名：【冯玺成】 | 学号：【24001010403】 |
+# 时间：2026-12-03 | 大模型：DeepSeek-V4.1-Flash
+#
+# Netlify 部署配置：
+#   - Publish = 仓库根目录
+#   - 无 Build command（纯静态托管，所有 html/css/js/图片已就绪）
+#   - _redirects 处理 SPA 路径兜底
+
+[build]
+  publish = "."
+
+# SPA 回退：找不到文件时回退到首页，避免直链 404
+/*    /index.html   200
